@@ -31,3 +31,18 @@
 | `code .` | Abre o projeto no VS Code. |
 
 E depois digite primeiro | `npm run dev` |, abra outro terminal e digite | `npm run api ` | para o projeto funcionar. 
+
+
+## Nome do Projeto: Atividade: do Vite para o Next.js
+
+Atividade prática sobre a transição do roteamento baseado em código (**React Router DOM**) para o roteamento baseado em arquivos (**Next.js App Router**), com foco em estrutura de pastas, layouts e criação da primeira rota.
+
+## O que foi feito
+
+* Inicialização do projeto com `npx create-next-app@latest` utilizando TypeScript, ESLint, Tailwind CSS, diretório `src/` e App Router
+* Limpeza do template inicial em `src/app/page.tsx` com exibição do título do projeto
+* Criação da rota `/dashboard` em `src/app/dashboard/page.tsx`
+* Validação local do servidor e das rotas (`/`, `/dashboard`)
+* Versionamento no Git com o commit `chore: initial next.js setup`
+
+**Aguardo avaliação e a observação do Professor Winnicius para corrigir atividade que me deu a dor de cabeça** 😅
